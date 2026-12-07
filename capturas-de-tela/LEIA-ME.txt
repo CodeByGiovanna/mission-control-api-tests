@@ -1,0 +1,9 @@
+Capturas de tela da execução (IntelliJ IDEA)
+
+01-teste-service.png      AvaliacaoMissaoServiceTest - todos os testes verdes
+02-teste-controller.png   AvaliacaoMissaoControllerTest - todos os testes verdes
+03-aplicacao-rodando.png  MissionControlApplication iniciada na porta 8080
+04-cliente-200-true.png   GET /avaliacoes/missoes/1  -> 200, prontaParaLancamento true
+05-cliente-200-false.png  GET /avaliacoes/missoes/2  -> 200, prontaParaLancamento false
+06-cliente-404.png        GET /avaliacoes/missoes/99 -> 404, message
+07-cliente-400.png        GET /avaliacoes/missoes/0  -> 400, message

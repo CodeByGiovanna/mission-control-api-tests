@@ -1,0 +1,23 @@
+### Missão 1 (Aurora Lunar) - PLANEJADA, com tripulantes, 2028 -> 200, prontaParaLancamento = true
+GET http://localhost:8080/avaliacoes/missoes/1
+Accept: application/json
+
+### Missão 2 (Vigia de Marte) - EM_ANDAMENTO -> 200, prontaParaLancamento = false
+GET http://localhost:8080/avaliacoes/missoes/2
+Accept: application/json
+
+### Missão 3 (Sonda Europa) - CONCLUIDA -> 200, prontaParaLancamento = false
+GET http://localhost:8080/avaliacoes/missoes/3
+Accept: application/json
+
+### Missão inexistente -> 404 Not Found
+GET http://localhost:8080/avaliacoes/missoes/99
+Accept: application/json
+
+### ID zero -> 400 Bad Request
+GET http://localhost:8080/avaliacoes/missoes/0
+Accept: application/json
+
+### ID negativo -> 400 Bad Request
+GET http://localhost:8080/avaliacoes/missoes/-1
+Accept: application/json
